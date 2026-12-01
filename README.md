@@ -18,12 +18,12 @@ I’m a B.Tech student in Visakhapatnam, India. Under the name **AFX**, I build 
   </picture>
 </a>
 
-**[Open the interactive scroll view ↗](https://raw.githack.com/arfanshaik/arfanshaik/main/scroll.html)**
+**[Open the interactive scroll view ↗](https://raw.githack.com/arfanshaik/arfanshaik/main/scroll.html?v=2)**
 
 <h2>
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/selected-work-mobile.svg?v=2#still">
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/selected-work.svg?v=2#still">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/selected-work-mobile.svg?v=2s#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/selected-work.svg?v=2s#still">
   <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/selected-work-mobile.svg?v=2">
   <img src="./assets/motion/selected-work.svg?v=2" width="100%" alt="Selected work in AI interfaces, college esports and developer tools">
 </picture>
@@ -32,8 +32,8 @@ I’m a B.Tech student in Visakhapatnam, India. Under the name **AFX**, I build 
 <p>
 <a href="https://github.com/arfanshaik/AFX-AI-LLM">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/xanix-mobile.svg?v=2#still">
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/xanix.svg?v=2#still">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/xanix-mobile.svg?v=2s#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/xanix.svg?v=2s#still">
   <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/xanix-mobile.svg?v=2">
   <img src="./assets/motion/xanix.svg?v=2" width="100%" alt="XANIX. Stream a reply, attach a document and return to the chat later. React and FastAPI. Open the repository.">
 </picture>
@@ -43,8 +43,8 @@ I’m a B.Tech student in Visakhapatnam, India. Under the name **AFX**, I build 
 <p>
 <a href="https://github.com/arfanshaik/niat-clutch-arena-">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/clutch-arena-mobile.svg?v=2#still">
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/clutch-arena.svg?v=2#still">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/clutch-arena-mobile.svg?v=2s#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/clutch-arena.svg?v=2s#still">
   <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/clutch-arena-mobile.svg?v=2">
   <img src="./assets/motion/clutch-arena.svg?v=2" width="100%" alt="Clutch Arena. Find college esports tournaments and try a playable reflex test. HTML, CSS and JavaScript. Open the repository.">
 </picture>
@@ -54,8 +54,8 @@ I’m a B.Tech student in Visakhapatnam, India. Under the name **AFX**, I build 
 <p>
 <a href="https://github.com/arfanshaik/AFX-API-Inspector">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/api-inspector-mobile.svg?v=2#still">
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/api-inspector.svg?v=2#still">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/api-inspector-mobile.svg?v=2s#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/api-inspector.svg?v=2s#still">
   <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/api-inspector-mobile.svg?v=2">
   <img src="./assets/motion/api-inspector.svg?v=2" width="100%" alt="AFX API Inspector. Inspect HTTP headers, time requests and replay them in the terminal. TypeScript and Node.js. Open the repository.">
 </picture>
@@ -79,8 +79,8 @@ I’m a B.Tech student in Visakhapatnam, India. Under the name **AFX**, I build 
 
 <h2>
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/toolkit-mobile.svg?v=2#still">
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/toolkit.svg?v=2#still">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/toolkit-mobile.svg?v=2s#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/toolkit.svg?v=2s#still">
   <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/toolkit-mobile.svg?v=2">
   <img src="./assets/motion/toolkit.svg?v=2" width="100%" alt="My toolkit. React, TypeScript, Next.js, HTML, CSS, Vite, JavaScript, Python, FastAPI, Node.js, Go, C++, Git, Figma and GitHub Actions.">
 </picture>
@@ -99,8 +99,8 @@ Right now I’m learning how to make an AI assistant link back to the passage it
 
 <h2>
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/contribution-weeks-mobile.svg?v=2#still">
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/contribution-weeks.svg?v=2#still">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/contribution-weeks-mobile.svg?v=2s#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/contribution-weeks.svg?v=2s#still">
   <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/contribution-weeks-mobile.svg?v=2">
   <img src="./assets/contribution-weeks.svg?v=2" width="100%" alt="GitHub activity over my latest twelve weeks. Each bar shows one week of contributions.">
 </picture>
@@ -108,7 +108,7 @@ Right now I’m learning how to make an AI assistant link back to the passage it
 
 <p>
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/snake.svg?v=2#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/snake.svg?v=2s#still">
   <img src="./assets/snake.svg?v=2" width="100%" alt="A moving snake follows the past year of GitHub contributions.">
 </picture>
 </p>
@@ -117,7 +117,7 @@ Right now I’m learning how to make an AI assistant link back to the passage it
 <summary><strong>View the year as a 3D skyline</strong></summary>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/skyline.svg?v=2#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/skyline.svg?v=2s#still">
   <img src="./assets/skyline.svg?v=2" width="100%" alt="A block for each day of GitHub contributions. Taller blocks mean more contributions.">
 </picture>
 
@@ -126,8 +126,8 @@ Right now I’m learning how to make an AI assistant link back to the passage it
 <p>
 <a href="https://shaikarfandev.netlify.app/">
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/portfolio-mobile.svg?v=2#still">
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/portfolio.svg?v=2#still">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 700px)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/portfolio-mobile.svg?v=2s#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/portfolio.svg?v=2s#still">
   <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/portfolio-mobile.svg?v=2">
   <img src="./assets/motion/portfolio.svg?v=2" width="100%" alt="Visit my portfolio. I’m open to internships and collaborations.">
 </picture>
