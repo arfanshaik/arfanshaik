@@ -7,7 +7,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 LEVELS = ["NONE", "FIRST_QUARTILE", "SECOND_QUARTILE", "THIRD_QUARTILE", "FOURTH_QUARTILE"]
-DOTS = ["#28252b", "#703142", "#a73d51", "#e6505e", "#ff4257"]
+DOTS = ["#29292d", "#59101c", "#9b142a", "#db2039", "#ff2544"]
 MONO = "ui-monospace, SFMono-Regular, Consolas, monospace"
 
 
@@ -34,12 +34,20 @@ def calendar_days(source):
     return days
 
 
+# The picture element can request a still frame even when the browser treats
+# an external SVG as a separate document with its own media preferences.
+STILL_START = ('<style>#still:target ~ .artwork *{animation:none!important}'
+               '#still:target ~ .artwork .motion,#still:target ~ .artwork .eaten,'
+               '#still:target ~ .artwork .probe{display:none}</style><g id="still"/><g class="artwork">')
+
+
 def document(title, desc, height, elements):
     return "\n".join([
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 {height}" role="img" aria-labelledby="title desc">',
         f'<title id="title">{escape(title)}</title><desc id="desc">{escape(desc)}</desc>',
-        f'<rect width="1000" height="{height}" rx="16" fill="#000000"/>',
-        *elements, '</svg>', ''
+        STILL_START,
+        f'<rect width="1000" height="{height}" fill="#09090b"/>',
+        *elements, '</g></svg>', ''
     ])
 
 
@@ -76,9 +84,9 @@ def snake_calendar(days, tiles):
         '<defs><clipPath id="field"><rect x="55" y="69" width="920" height="123"/></clipPath></defs>',
         '<style>@media (prefers-reduced-motion:reduce){.motion,.eaten{display:none}}</style>',
         label(34, 35, 'CONTRIBUTION SNAKE', 16, '#ffffff'),
-        label(966, 35, f'{sum(n for _, n, _ in days):,} contributions', 14, '#ff435a', 'end'),
-        *(label(x(w), 61, name, 11, '#e3e3e3') for w, name in month_marks(tiles)),
-        *(label(33, y(r) + 4, s, 10, '#e3e3e3') for r, s in [(1,'M'), (3,'W'), (5,'F')])
+        label(966, 35, f'{sum(n for _, n, _ in days):,} contributions', 14, '#ff344c', 'end'),
+        *(label(x(w), 61, name, 11, '#c7c7ca') for w, name in month_marks(tiles)),
+        *(label(33, y(r) + 4, s, 10, '#c7c7ca') for r, s in [(1,'M'), (3,'W'), (5,'F')])
     ]
     for pos, (day, count, level) in tiles.items():
         wx, wy = pos
@@ -90,14 +98,14 @@ def snake_calendar(days, tiles):
                          f'<animate attributeName="opacity" calcMode="discrete" dur="25s" repeatCount="indefinite" '
                          f'values="0;0.9;0" keyTimes="0;{at:.6f};1"/></rect>')
     parts.append('<g class="motion" clip-path="url(#field)">')
-    for lag, color in [(3,'#9c3346'),(2,'#d84553'),(1,'#ff625e'),(0,'#ffffff')]:
+    for lag, color in [(3,'#971326'),(2,'#d31b32'),(1,'#ff2544'),(0,'#ffffff')]:
         frames = [path[max(i - lag, 0)] for i in range(len(path))]
         coords = ';'.join(f'{x(w):.2f} {y(r):.2f}' for w, r in frames)
         parts.append(f'<g><animateTransform attributeName="transform" type="translate" values="{coords}" '
                      f'dur="25s" repeatCount="indefinite" calcMode="linear"/>'
                      f'<rect x="-6" y="-6" width="12" height="12" rx="4" fill="{color}"/></g>')
-    parts.extend(['</g>', label(34, 219, days[0][0].isoformat(), 12, '#e3e3e3'),
-                  label(966, 219, days[-1][0].isoformat(), 12, '#e3e3e3', 'end')])
+    parts.extend(['</g>', label(34, 219, days[0][0].isoformat(), 12, '#c7c7ca'),
+                  label(966, 219, days[-1][0].isoformat(), 12, '#c7c7ca', 'end')])
     return document("Contribution snake", "The snake collects squares for days with contributions.", 240, parts)
 
 
@@ -109,7 +117,7 @@ def skyline(days, tiles):
              '.glint{opacity:0;animation:light 6s ease-in-out infinite}'
              '@media(prefers-reduced-motion:reduce){.glint{animation:none}}</style>',
              label(34, 35, 'CONTRIBUTION SKYLINE', 16, '#ffffff'),
-             label(966, 35, f'Peak day  /  {peak} contributions', 14, '#ff435a', 'end')]
+             label(966, 35, f'Peak day  /  {peak} contributions', 14, '#ff344c', 'end')]
     for (w, r), (day, count, level) in sorted(tiles.items(), key=lambda v: (v[0][1], v[0][0])):
         px, py = 100 + w * step - r * 9, 132 + w * 0.8 + r * 8
         h = 2 + (67 * math.sqrt(count / peak) if peak else 0)
@@ -121,15 +129,15 @@ def skyline(days, tiles):
             coords = ' '.join(f'{i:.2f},{j:.2f}' for i, j in points)
             return f'<polygon points="{coords}" fill="{fill}"/>'
         parts.extend([f'<g><title>{day}: {count}</title>',
-                      face([d, c, (c[0], c[1]+h), (d[0], d[1]+h)], '#71313d' if count else '#1c1b20'),
-                      face([c, b, (b[0], b[1]+h), (c[0], c[1]+h)], '#a03c4c' if count else '#26232a'),
+                      face([d, c, (c[0], c[1]+h), (d[0], d[1]+h)], '#60101c' if count else '#1b1b1f'),
+                      face([c, b, (b[0], b[1]+h), (c[0], c[1]+h)], '#991329' if count else '#252529'),
                       face([a, b, c, d], DOTS[level])])
         if count:
             delay = w / columns * 4
             parts.append(f'<g class="glint" style="animation-delay:{delay:.2f}s">'
-                         + face([a, b, c, d], '#ffe4e8') + '</g>')
+                         + face([a, b, c, d], '#ffffff') + '</g>')
         parts.append('</g>')
-    parts.extend(label(round(47 + w * step), 254, name, 11, '#e3e3e3') for w, name in month_marks(tiles))
+    parts.extend(label(round(47 + w * step), 254, name, 11, '#c7c7ca') for w, name in month_marks(tiles))
     parts.append(label(34, 283, 'Taller blocks mark days with more contributions.', 13, '#eeeeee'))
     return document('3D contribution graph', 'One block per day. Weeks run left to right.', 305, parts)
 
@@ -154,28 +162,37 @@ def weekly_activity(days, mobile=False):
         '<title id="title">GitHub activity</title>',
         f'<desc id="description">{total:,} contributions from {first_label} through {last_label}. '
         'Each bar is a week, with the latest week on the right.</desc>',
-        '<defs><linearGradient id="red" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff536d"/>'
-        '<stop offset="1" stop-color="#ad2444"/></linearGradient></defs>',
-        '<style>@media(prefers-reduced-motion:no-preference){.shine{animation:scan 7s ease-in-out infinite}'
+        STILL_START,
+        '<defs><linearGradient id="red" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff2544"/>'
+        '<stop offset="1" stop-color="#9d1226"/></linearGradient></defs>',
+        '<style>.probe{opacity:0}@media(prefers-reduced-motion:no-preference){'
+        '.probe{opacity:1;animation:probe 5s linear infinite}'
+        '@keyframes probe{from{transform:translateX(0)}to{transform:translateX(var(--span))}}'
+        '.shine{animation:scan 7s ease-in-out infinite}'
         '@keyframes scan{0%,16%,80%,100%{opacity:0}44%{opacity:.65}}}</style>',
-        f'<rect width="{w}" height="{h}" fill="#171418"/>',
-        label(27 if mobile else 39, 35 if mobile else 42, 'GITHUB ACTIVITY', 18, '#ffacb9'),
+        f'<rect width="{w}" height="{h}" fill="#09090b"/>',
+        label(27 if mobile else 39, 35 if mobile else 42, 'GITHUB ACTIVITY', 18, '#ff4158'),
     ]
     size = (70 if mobile else 94) if total < 10000 else (55 if mobile else 75)
-    parts.append(f'<text x="{22 if mobile else 34}" y="{104 if mobile else 133}" fill="#f4eee5" '
+    parts.append(f'<text x="{22 if mobile else 34}" y="{104 if mobile else 133}" fill="#f8f8f8" '
                  f'font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="{size}">{total:,}</text>')
     if mobile:
         label_x = max(196, 35 + len(f'{total:,}') * size * .64)
-        parts.extend([label(label_x, 77, 'contributions', 21, '#f4eee5'),
-                      label(label_x, 104, 'in 12 weeks', 20, '#d2bdc4')])
+        parts.extend([label(label_x, 77, 'contributions', 21, '#f8f8f8'),
+                      label(label_x, 104, 'in 12 weeks', 20, '#b9b9bd')])
         baseline, left, pitch, width, chart_height = 207, 32, 48, 33, 70
     else:
-        parts.extend([label(40, 164, 'contributions in 12 weeks', 18, '#f4eee5'),
-                      label(40, 203, f'{first_label} – {last_label}', 15, '#d2bdc4')])
+        parts.extend([label(40, 164, 'contributions in 12 weeks', 18, '#f8f8f8'),
+                      label(40, 203, f'{first_label} – {last_label}', 15, '#b9b9bd')])
         baseline, left, pitch, width, chart_height = 163, 452, 42, 29, 97
     right = left + 11 * pitch + width
     for y in (baseline - chart_height, baseline - chart_height / 2, baseline):
-        parts.append(f'<path d="M{left-4} {y}H{right+4}" fill="none" stroke="#51444e" stroke-dasharray="3 6"/>')
+        parts.append(f'<path d="M{left-4} {y}H{right+4}" fill="none" stroke="#36363a" stroke-dasharray="3 6"/>')
+    span = right - left
+    parts.append(f'<g style="--span:{span}px"><g class="probe">'
+                 f'<path d="M{left} {baseline-chart_height}V{baseline+5}" stroke="#ff2544" '
+                 'stroke-opacity=".45" stroke-dasharray="3 4"/>'
+                 f'<path d="M{left-3} {baseline+7}l3 -4 3 4z" fill="#ff2544"/></g></g>')
     for i, count in enumerate(counts):
         x = left + i * pitch
         height = max(3, round(chart_height * count / maximum)) if maximum else 3
@@ -186,15 +203,15 @@ def weekly_activity(days, mobile=False):
         if count:
             parts.append(f'<rect x="{x}" y="{y}" width="{width}" height="{height}" rx="2" fill="url(#red)"/>')
             parts.append(f'<rect class="shine" x="{x}" y="{y}" width="{width}" height="3" rx="1" '
-                         f'fill="#fff2e5" opacity="0" style="animation-delay:{i * 0.19:.2f}s"/>')
+                         f'fill="#ffffff" opacity="0" style="animation-delay:{i * 0.19:.2f}s"/>')
         else:
-            parts.append(f'<rect x="{x}" y="{baseline-2}" width="{width}" height="2" fill="#92737d"/>')
+            parts.append(f'<rect x="{x}" y="{baseline-2}" width="{width}" height="2" fill="#77777d"/>')
         if maximum and i == counts.index(maximum):
-            parts.append(label(x + width/2, y - 6, str(count), 15, '#ffbdc8', 'middle'))
+            parts.append(label(x + width/2, y - 6, str(count), 15, '#f8f8f8', 'middle'))
         parts.append('</g>')
-    parts.extend([label(left, baseline + 32, first_label if mobile else start.strftime('%d %b'), 16, '#dccbd0'),
-                  label(right, baseline + 32, last_label if mobile else end.strftime('%d %b'), 16, '#dccbd0', 'end'),
-                  '</svg>', ''])
+    parts.extend([label(left, baseline + 32, first_label if mobile else start.strftime('%d %b'), 16, '#bebec2'),
+                  label(right, baseline + 32, last_label if mobile else end.strftime('%d %b'), 16, '#bebec2', 'end'),
+                  '</g></svg>', ''])
     return '\n'.join(parts)
 
 

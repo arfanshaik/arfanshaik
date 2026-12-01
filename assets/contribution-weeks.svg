@@ -1,58 +1,60 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="228" viewBox="0 0 1000 228" role="img" aria-labelledby="title description">
 <title id="title">GitHub activity</title>
 <desc id="description">208 contributions from 13 Sep 2026 through 01 Dec 2026. Each bar is a week, with the latest week on the right.</desc>
-<defs><linearGradient id="red" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff536d"/><stop offset="1" stop-color="#ad2444"/></linearGradient></defs>
-<style>@media(prefers-reduced-motion:no-preference){.shine{animation:scan 7s ease-in-out infinite}@keyframes scan{0%,16%,80%,100%{opacity:0}44%{opacity:.65}}}</style>
-<rect width="1000" height="228" fill="#171418"/>
-<text x="39" y="42" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="18" fill="#ffacb9">GITHUB ACTIVITY</text>
-<text x="34" y="133" fill="#f4eee5" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="94">208</text>
-<text x="40" y="164" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="18" fill="#f4eee5">contributions in 12 weeks</text>
-<text x="40" y="203" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15" fill="#d2bdc4">13 Sep 2026 – 01 Dec 2026</text>
-<path d="M448 66H947" fill="none" stroke="#51444e" stroke-dasharray="3 6"/>
-<path d="M448 114.5H947" fill="none" stroke="#51444e" stroke-dasharray="3 6"/>
-<path d="M448 163H947" fill="none" stroke="#51444e" stroke-dasharray="3 6"/>
+<style>#still:target ~ .artwork *{animation:none!important}#still:target ~ .artwork .motion,#still:target ~ .artwork .eaten,#still:target ~ .artwork .probe{display:none}</style><g id="still"/><g class="artwork">
+<defs><linearGradient id="red" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff2544"/><stop offset="1" stop-color="#9d1226"/></linearGradient></defs>
+<style>.probe{opacity:0}@media(prefers-reduced-motion:no-preference){.probe{opacity:1;animation:probe 5s linear infinite}@keyframes probe{from{transform:translateX(0)}to{transform:translateX(var(--span))}}.shine{animation:scan 7s ease-in-out infinite}@keyframes scan{0%,16%,80%,100%{opacity:0}44%{opacity:.65}}}</style>
+<rect width="1000" height="228" fill="#09090b"/>
+<text x="39" y="42" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="18" fill="#ff4158">GITHUB ACTIVITY</text>
+<text x="34" y="133" fill="#f8f8f8" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="94">208</text>
+<text x="40" y="164" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="18" fill="#f8f8f8">contributions in 12 weeks</text>
+<text x="40" y="203" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15" fill="#b9b9bd">13 Sep 2026 – 01 Dec 2026</text>
+<path d="M448 66H947" fill="none" stroke="#36363a" stroke-dasharray="3 6"/>
+<path d="M448 114.5H947" fill="none" stroke="#36363a" stroke-dasharray="3 6"/>
+<path d="M448 163H947" fill="none" stroke="#36363a" stroke-dasharray="3 6"/>
+<g style="--span:491px"><g class="probe"><path d="M452 66V168" stroke="#ff2544" stroke-opacity=".45" stroke-dasharray="3 4"/><path d="M449 170l3 -4 3 4z" fill="#ff2544"/></g></g>
 <g><title>2026-09-13 to 2026-09-19: 0 contributions</title>
-<rect x="452" y="161" width="29" height="2" fill="#92737d"/>
+<rect x="452" y="161" width="29" height="2" fill="#77777d"/>
 </g>
 <g><title>2026-09-20 to 2026-09-26: 173 contributions</title>
 <rect x="494" y="66" width="29" height="97" rx="2" fill="url(#red)"/>
-<rect class="shine" x="494" y="66" width="29" height="3" rx="1" fill="#fff2e5" opacity="0" style="animation-delay:0.19s"/>
-<text x="508.5" y="60" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15" fill="#ffbdc8">173</text>
+<rect class="shine" x="494" y="66" width="29" height="3" rx="1" fill="#ffffff" opacity="0" style="animation-delay:0.19s"/>
+<text x="508.5" y="60" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15" fill="#f8f8f8">173</text>
 </g>
 <g><title>2026-09-27 to 2026-10-03: 16 contributions</title>
 <rect x="536" y="154" width="29" height="9" rx="2" fill="url(#red)"/>
-<rect class="shine" x="536" y="154" width="29" height="3" rx="1" fill="#fff2e5" opacity="0" style="animation-delay:0.38s"/>
+<rect class="shine" x="536" y="154" width="29" height="3" rx="1" fill="#ffffff" opacity="0" style="animation-delay:0.38s"/>
 </g>
 <g><title>2026-10-04 to 2026-10-10: 3 contributions</title>
 <rect x="578" y="160" width="29" height="3" rx="2" fill="url(#red)"/>
-<rect class="shine" x="578" y="160" width="29" height="3" rx="1" fill="#fff2e5" opacity="0" style="animation-delay:0.57s"/>
+<rect class="shine" x="578" y="160" width="29" height="3" rx="1" fill="#ffffff" opacity="0" style="animation-delay:0.57s"/>
 </g>
 <g><title>2026-10-11 to 2026-10-17: 0 contributions</title>
-<rect x="620" y="161" width="29" height="2" fill="#92737d"/>
+<rect x="620" y="161" width="29" height="2" fill="#77777d"/>
 </g>
 <g><title>2026-10-18 to 2026-10-24: 0 contributions</title>
-<rect x="662" y="161" width="29" height="2" fill="#92737d"/>
+<rect x="662" y="161" width="29" height="2" fill="#77777d"/>
 </g>
 <g><title>2026-10-25 to 2026-10-31: 0 contributions</title>
-<rect x="704" y="161" width="29" height="2" fill="#92737d"/>
+<rect x="704" y="161" width="29" height="2" fill="#77777d"/>
 </g>
 <g><title>2026-11-01 to 2026-11-07: 0 contributions</title>
-<rect x="746" y="161" width="29" height="2" fill="#92737d"/>
+<rect x="746" y="161" width="29" height="2" fill="#77777d"/>
 </g>
 <g><title>2026-11-08 to 2026-11-14: 0 contributions</title>
-<rect x="788" y="161" width="29" height="2" fill="#92737d"/>
+<rect x="788" y="161" width="29" height="2" fill="#77777d"/>
 </g>
 <g><title>2026-11-15 to 2026-11-21: 8 contributions</title>
 <rect x="830" y="159" width="29" height="4" rx="2" fill="url(#red)"/>
-<rect class="shine" x="830" y="159" width="29" height="3" rx="1" fill="#fff2e5" opacity="0" style="animation-delay:1.71s"/>
+<rect class="shine" x="830" y="159" width="29" height="3" rx="1" fill="#ffffff" opacity="0" style="animation-delay:1.71s"/>
 </g>
 <g><title>2026-11-22 to 2026-11-28: 0 contributions</title>
-<rect x="872" y="161" width="29" height="2" fill="#92737d"/>
+<rect x="872" y="161" width="29" height="2" fill="#77777d"/>
 </g>
 <g><title>2026-11-29 to 2026-12-01: 8 contributions</title>
 <rect x="914" y="159" width="29" height="4" rx="2" fill="url(#red)"/>
-<rect class="shine" x="914" y="159" width="29" height="3" rx="1" fill="#fff2e5" opacity="0" style="animation-delay:2.09s"/>
+<rect class="shine" x="914" y="159" width="29" height="3" rx="1" fill="#ffffff" opacity="0" style="animation-delay:2.09s"/>
 </g>
-<text x="452" y="195" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" fill="#dccbd0">13 Sep</text>
-<text x="943" y="195" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" fill="#dccbd0">01 Dec</text>
-</svg>
+<text x="452" y="195" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" fill="#bebec2">13 Sep</text>
+<text x="943" y="195" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" fill="#bebec2">01 Dec</text>
+</g></svg>

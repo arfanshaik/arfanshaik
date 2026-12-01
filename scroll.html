@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090b">
+  <title>Shaik Arfan · Selected work</title>
+  <meta name="description" content="Selected AI, esports and developer projects by Shaik Arfan, a B.Tech student in Visakhapatnam.">
+  <style>
+    :root { color-scheme: dark; --ink: #09090b; --paper: #f8f8f8; --red: #ff2544; --line: #303034; --muted: #b9b9bd; }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: var(--ink); color: var(--paper); font: 500 16px/1.55 system-ui, -apple-system, 'Segoe UI', sans-serif; }
+    a { color: inherit; text-underline-offset: .24em; }
+    a:focus-visible, summary:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
+    .skip { position: fixed; top: 8px; left: 10px; z-index: 5; padding: .5rem .8rem; background: var(--ink); transform: translateY(-150%); }
+    .skip:focus { transform: none; }
+    header { position: sticky; top: 0; z-index: 3; background: #09090bf5; border-bottom: 1px solid var(--line); }
+    .bar, main { width: min(1100px, calc(100% - clamp(20px, 6vw, 76px))); margin-inline: auto; }
+    .bar { display: flex; align-items: center; gap: clamp(16px, 4vw, 45px); min-height: 59px; }
+    .signature { font: italic 900 26px/.9 Arial, sans-serif; letter-spacing: -2.5px; color: var(--red); text-decoration: none; }
+    .signature span { color: var(--paper); }
+    nav { display: flex; align-items: center; gap: clamp(13px, 2.5vw, 30px); }
+    nav a, .github, .label { font: 600 12px/1.3 ui-monospace, SFMono-Regular, Consolas, monospace; }
+    nav a, .github { color: var(--muted); text-decoration: none; }
+    nav a[aria-current], nav a:hover, .github:hover { color: var(--paper); }
+    nav a[aria-current]::after { content: ''; display: block; height: 2px; margin-top: 3px; margin-bottom: -5px; background: var(--red); }
+    .github { margin-left: auto; white-space: nowrap; }
+    .progress { position: absolute; bottom: -1px; width: 100%; height: 2px; background: var(--red); transform-origin: left center; transform: scaleX(var(--progress,0)); }
+    main { padding: clamp(14px, 3vw, 34px) 0 0; }
+    section, #top { scroll-margin-top: 76px; }
+    section { margin-top: clamp(30px, 5.6vw, 66px); }
+    h1, h2, p { margin: 0; }
+    .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    picture, .cover, .hero, .plain-image { display: block; }
+    picture img, .plain-image { width: 100%; height: auto; display: block; }
+    picture { aspect-ratio: var(--desktop); }
+    picture img { height: 100%; }
+    .hero { border: 1px solid var(--line); }
+    .about { display: flex; justify-content: space-between; gap: 1.2rem; align-items: baseline; margin: 19px 0 0; }
+    .about h1 { font-size: clamp(20px, 2.4vw, 29px); letter-spacing: -.05em; line-height: 1.12; }
+    .about p { color: var(--muted); font-size: clamp(13px,1.5vw,16px); }
+    .cover { text-decoration: none; }
+    .panel { border-bottom: 1px solid #212124; }
+    .panel + .panel { margin-top: 8px; }
+    .stage { position: relative; }
+    .reveal { overflow: clip; }
+    .reveal:focus-within { outline: 2px solid var(--red); outline-offset: 2px; }
+    .reveal:focus-within .stage { transform: none; clip-path: none; opacity: 1; }
+    #work h2, #tools h2 { margin-bottom: 16px; }
+    details { border-bottom: 1px solid var(--line); }
+    summary { cursor: pointer; padding: 15px 2px; font-size: 14px; color: var(--muted); }
+    summary::marker { color: var(--red); }
+    .links { display: flex; flex-wrap: wrap; gap: .4rem 1.5rem; padding: 0 0 16px 18px; font-size: 14px; }
+    .note { padding: 18px 0 0; color: var(--muted); max-width: 69ch; }
+    .activity { margin-bottom: 10px; }
+    footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; padding: 22px 0 36px; color: var(--muted); font-size: 14px; }
+    @media (prefers-reduced-motion: no-preference) {
+      html { scroll-behavior: smooth; }
+      .motion-ready .stage { opacity: var(--alpha,1); transform: translate(var(--shift,0px), var(--rise,0px)) scale(var(--zoom,1)); clip-path: inset(0 var(--right,0%) 0 var(--left,0%)); }
+      .cover:hover .stage { filter: brightness(1.09); }
+    }
+    @media (max-width: 700px) {
+      .bar { min-height: 52px; gap: 18px; }
+      nav { gap: 13px; }
+      .signature { font-size: 23px; }
+      nav a, .github { font-size: 11px; }
+      .about { align-items: flex-start; flex-direction: column; gap: 4px; }
+      picture { aspect-ratio: var(--mobile, var(--desktop)); }
+      section { scroll-margin-top: 65px; }
+      #work h2, #tools h2 { margin-bottom: 9px; }
+      .panel + .panel { margin-top: 4px; }
+    }
+    @media print { header, .skip, footer { display: none; } .motion-ready .stage { transform: none; clip-path: none; opacity: 1; } }
+  </style>
+</head>
+<body id="top">
+  <a class="skip" href="#work">Skip to projects</a>
+  <header>
+    <div class="bar">
+      <a class="signature" href="#top" aria-label="AFX, back to top">A<span>FX</span></a>
+      <nav aria-label="Profile sections"><a href="#work">Work</a><a href="#tools">Toolkit</a><a href="#activity">Activity</a></nav>
+      <a class="github" href="https://github.com/arfanshaik">GitHub ↗</a>
+    </div>
+    <div class="progress" aria-hidden="true"></div>
+  </header>
+  <main>
+    <a class="hero" href="https://shaikarfandev.netlify.app/">
+      <picture style="--desktop: 1200/450">
+        <source media="(prefers-reduced-motion: reduce)" srcset="assets/afx-scarlet-hero-still.png">
+        <source type="image/webp" srcset="assets/afx-scarlet-hero.webp">
+        <img src="assets/afx-scarlet-hero.gif" width="1200" height="450" alt="Open my portfolio. The AFX intro pairs a red-eyed character with animated red and white lettering.">
+      </picture>
+    </a>
+    <div class="about"><h1>Shaik Arfan</h1><p>B.Tech student in Visakhapatnam, India</p></div>
+    <section id="work" aria-label="Selected work">
+      <h2 class="reveal"><span class="sr">Selected work</span><span class="stage cover"><picture style="--desktop:1100/158;--mobile:550/157"><source media="(prefers-reduced-motion: reduce) and (max-width:700px)" srcset="assets/motion/selected-work-mobile.svg?v=2#still"><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/selected-work.svg?v=2#still"><source media="(max-width:700px)" srcset="assets/motion/selected-work-mobile.svg?v=2"><img src="assets/motion/selected-work.svg?v=2" alt="Selected work in AI, esports and developer tools"></picture></span></h2>
+      <div class="panel reveal"><a class="cover stage" href="https://github.com/arfanshaik/AFX-AI-LLM"><picture style="--desktop:1100/305;--mobile:550/495"><source media="(prefers-reduced-motion: reduce) and (max-width:700px)" srcset="assets/motion/xanix-mobile.svg?v=2#still"><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/xanix.svg?v=2#still"><source media="(max-width:700px)" srcset="assets/motion/xanix-mobile.svg?v=2"><img src="assets/motion/xanix.svg?v=2" alt="XANIX. A self-hosted chat workspace with streaming replies and document attachments. React and FastAPI. View repository."></picture></a></div>
+      <div class="panel reveal"><a class="cover stage" href="https://github.com/arfanshaik/niat-clutch-arena-"><picture style="--desktop:1100/305;--mobile:550/495"><source media="(prefers-reduced-motion: reduce) and (max-width:700px)" srcset="assets/motion/clutch-arena-mobile.svg?v=2#still"><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/clutch-arena.svg?v=2#still"><source media="(max-width:700px)" srcset="assets/motion/clutch-arena-mobile.svg?v=2"><img src="assets/motion/clutch-arena.svg?v=2" alt="Clutch Arena. College esports schedules and a playable reflex warm-up. HTML, CSS and JavaScript. View repository."></picture></a></div>
+      <div class="panel reveal"><a class="cover stage" href="https://github.com/arfanshaik/AFX-API-Inspector"><picture style="--desktop:1100/305;--mobile:550/495"><source media="(prefers-reduced-motion: reduce) and (max-width:700px)" srcset="assets/motion/api-inspector-mobile.svg?v=2#still"><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/api-inspector.svg?v=2#still"><source media="(max-width:700px)" srcset="assets/motion/api-inspector-mobile.svg?v=2"><img src="assets/motion/api-inspector.svg?v=2" alt="AFX API Inspector. Inspect HTTP headers, measure request times and replay saved requests. TypeScript and Node.js. View repository."></picture></a></div>
+      <details><summary>Project screenshots and more repositories</summary><div class="links">
+        <a href="https://github.com/arfanshaik/AFX-AI-LLM/blob/main/images/desktop-chat.png">XANIX screenshot</a><a href="https://github.com/arfanshaik/arfanshaik/blob/main/assets/projects/api-inspector.webp">API Inspector screenshot</a><a href="https://github.com/arfanshaik/AFX-PC-Intelligence">PC Intelligence</a><a href="https://github.com/arfanshaik/AFX-Regex-Tester">Regex Tester</a><a href="https://github.com/arfanshaik/AFX-LogWatch">LogWatch</a><a href="https://github.com/arfanshaik?tab=repositories">All repositories ↗</a>
+      </div></details>
+    </section>
+    <section id="tools" aria-label="My toolkit">
+      <h2 class="reveal"><span class="sr">My toolkit</span><span class="stage cover"><picture style="--desktop:1100/206;--mobile:550/210"><source media="(prefers-reduced-motion: reduce) and (max-width:700px)" srcset="assets/motion/toolkit-mobile.svg?v=2#still"><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/toolkit.svg?v=2#still"><source media="(max-width:700px)" srcset="assets/motion/toolkit-mobile.svg?v=2"><img src="assets/motion/toolkit.svg?v=2" alt="My toolkit includes React, TypeScript, Next.js, HTML, CSS, Vite, JavaScript, Python, FastAPI, Node.js, Go, C++, Git, Figma and GitHub Actions."></picture></span></h2>
+      <p class="note">Right now I’m learning how to make an AI assistant link back to the passage it used to answer a question.</p>
+    </section>
+    <section id="activity" aria-label="GitHub activity">
+      <h2 class="sr">GitHub activity</h2>
+      <div class="reveal activity"><div class="stage"><picture style="--desktop:1000/228;--mobile:620/260"><source media="(prefers-reduced-motion: reduce) and (max-width:700px)" srcset="assets/contribution-weeks-mobile.svg?v=2#still"><source media="(prefers-reduced-motion: reduce)" srcset="assets/contribution-weeks.svg?v=2#still"><source media="(max-width:700px)" srcset="assets/contribution-weeks-mobile.svg?v=2"><img src="assets/contribution-weeks.svg?v=2" alt="Contribution totals for my latest twelve weeks on GitHub."></picture></div></div>
+      <picture style="--desktop:1000/240"><source media="(prefers-reduced-motion: reduce)" srcset="assets/snake.svg?v=2#still"><img class="plain-image" src="assets/snake.svg?v=2" width="1000" height="240" alt="A snake traces my last year of GitHub contributions."></picture>
+      <details><summary>View the year as a 3D skyline</summary><picture style="--desktop:1000/305"><source media="(prefers-reduced-motion: reduce)" srcset="assets/skyline.svg?v=2#still"><img class="plain-image" src="assets/skyline.svg?v=2" width="1000" height="305" alt="One block per day. Taller blocks mean more contributions."></picture></details>
+    </section>
+    <section aria-label="Portfolio and contact">
+      <div class="reveal"><a class="cover stage" href="https://shaikarfandev.netlify.app/"><picture style="--desktop:1100/245;--mobile:550/367"><source media="(prefers-reduced-motion: reduce) and (max-width:700px)" srcset="assets/motion/portfolio-mobile.svg?v=2#still"><source media="(prefers-reduced-motion: reduce)" srcset="assets/motion/portfolio.svg?v=2#still"><source media="(max-width:700px)" srcset="assets/motion/portfolio-mobile.svg?v=2"><img src="assets/motion/portfolio.svg?v=2" alt="Visit my portfolio. Open to internships and collaborations."></picture></a></div>
+    </section>
+    <footer><a href="https://www.linkedin.com/in/arfan-shaik-99k">Message me on LinkedIn ↗</a><a href="#top">Back to top ↑</a></footer>
+  </main>
+  <script>
+    const root = document.documentElement;
+    const progress = document.querySelector('.progress');
+    const header = document.querySelector('header');
+    const panels = Array.from(document.querySelectorAll('.reveal'));
+    const links = Array.from(document.querySelectorAll('nav a'));
+    const sections = links.map(link => document.querySelector(link.hash));
+    const motion = matchMedia('(prefers-reduced-motion: no-preference)');
+    const clamp = n => Math.min(1, Math.max(0, n));
+    let scheduled = false;
+
+    function renderScroll() {
+      scheduled = false;
+      const viewport = root.clientHeight;
+      const maximum = Math.max(1, root.scrollHeight - viewport);
+      const positions = panels.map(panel => panel.getBoundingClientRect().top);
+      const anchors = sections.map(section => section.getBoundingClientRect().top);
+      progress.style.setProperty('--progress', clamp(scrollY / maximum));
+      const activeBoundary = header.offsetHeight + 30;
+      const current = anchors.reduce((active, top, index) => top <= activeBoundary ? index : active, -1);
+      links.forEach((link, i) => {
+        if (i === current) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      });
+      root.classList.toggle('motion-ready', motion.matches);
+      if (!motion.matches) return;
+      panels.forEach((panel, i) => {
+        const distance = 1 - clamp((viewport - positions[i]) / (viewport * .43));
+        const amount = distance * distance;
+        const side = i % 2 ? -1 : 1;
+        const style = panel.style;
+        style.setProperty('--rise', `${Math.round(amount * 38)}px`);
+        style.setProperty('--shift', `${Math.round(amount * side * 52)}px`);
+        style.setProperty('--zoom', (1 - amount * .045).toFixed(3));
+        style.setProperty('--alpha', (1 - amount * .55).toFixed(3));
+        style.setProperty('--left', `${side > 0 ? amount * 20 : 0}%`);
+        style.setProperty('--right', `${side < 0 ? amount * 20 : 0}%`);
+      });
+    }
+    function scheduleScroll() {
+      if (scheduled) return;
+      scheduled = true;
+      requestAnimationFrame(renderScroll);
+    }
+    addEventListener('scroll', scheduleScroll, {passive: true});
+    addEventListener('resize', scheduleScroll);
+    addEventListener('load', scheduleScroll);
+    motion.addEventListener('change', scheduleScroll);
+    new ResizeObserver(scheduleScroll).observe(document.body);
+    renderScroll();
+  </script>
+</body>
+</html>
