@@ -18,63 +18,95 @@ I’m a B.Tech student in Visakhapatnam, India. Under the name **AFX**, I build 
   </picture>
 </a>
 
-## Skills and languages
+<h2>
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/selected-work-mobile.svg">
+  <img src="./assets/motion/selected-work.svg" width="100%" alt="Selected work">
+</picture>
+</h2>
 
-- **Programming languages** · Python, JavaScript, TypeScript, Go and C++
-- **Web development** · HTML, CSS, React, Vite, Node.js and FastAPI
-- **Design and workflow** · Figma for wireframes and prototypes, Git for version control and GitHub Actions for automated tests
-
-I’m learning how retrieval-augmented generation (RAG) can ground an AI assistant’s replies in the documents it retrieves.
-
-## Selected work
-
-### [XANIX](https://github.com/arfanshaik/AFX-AI-LLM)
-
-I connected a React and TypeScript chat interface to a Python backend built with FastAPI. You can attach a document, stream a reply from your model provider and return to the saved conversation.
-
+<p>
 <a href="https://github.com/arfanshaik/AFX-AI-LLM">
-  <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/projects/xanix-mobile.webp">
-    <img src="./assets/projects/xanix.webp" width="100%" alt="XANIX chat workspace with a message composer and shortcuts for analyzing files and writing code.">
-  </picture>
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/xanix-mobile.svg">
+  <img src="./assets/motion/xanix.svg" width="100%" alt="Open XANIX, my self-hosted AI workspace">
+</picture>
 </a>
+</p>
 
-### [AFX API Inspector](https://github.com/arfanshaik/AFX-API-Inspector)
+I connected a React chat interface to FastAPI so I could attach a document, watch the reply arrive, and pick up the conversation later. [See the XANIX chat interface](https://github.com/arfanshaik/AFX-AI-LLM/blob/main/images/desktop-chat.png).
 
-I built a TypeScript command-line tool for inspecting HTTP responses. It shows the status, headers and body, measures response times and can rerun a saved collection of requests. Here it is reading a local health endpoint.
+<p>
+<a href="https://github.com/arfanshaik/niat-clutch-arena-">
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/clutch-arena-mobile.svg">
+  <img src="./assets/motion/clutch-arena.svg" width="100%" alt="Open Clutch Arena, my college esports frontend">
+</picture>
+</a>
+</p>
 
+For our college esports circuit, I put the games, city schedules and a playable reflex warm-up in one place. [Explore Clutch Arena](https://github.com/arfanshaik/niat-clutch-arena-).
+
+<p>
 <a href="https://github.com/arfanshaik/AFX-API-Inspector">
-  <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/projects/api-inspector-mobile.webp">
-    <img src="./assets/projects/api-inspector.webp" width="100%" alt="API Inspector output from a local health check, showing 200 OK, the response time and a JSON body with status set to ok.">
-  </picture>
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/api-inspector-mobile.svg">
+  <img src="./assets/motion/api-inspector.svg" width="100%" alt="Open AFX API Inspector, my TypeScript HTTP command-line tool">
+</picture>
 </a>
+</p>
 
-### [AFX Portfolio](https://github.com/arfanshaik/AFX-portfolio-)
-
-I designed and built my portfolio in Next.js. The opening portrait reveals a samurai with a pointer, tap or keyboard input, and each project has its own case study.
-
-<a href="https://shaikarfandev.netlify.app/"><img src="./assets/projects/portfolio.webp" width="100%" alt="Open Shaik Arfan’s portfolio. The opening screen pairs his name with the samurai portrait reveal."></a>
-
-### More projects
-
-- [AFX PC Intelligence](https://github.com/arfanshaik/AFX-PC-Intelligence) · For a college hackathon, I built a PC planner that suggests parts for a budget in rupees and checks their compatibility.
-- [AFX Regex Tester](https://github.com/arfanshaik/AFX-Regex-Tester) · A browser playground for highlighting matches, inspecting capture groups and previewing replacements as you type.
-- [AFX LogWatch](https://github.com/arfanshaik/AFX-LogWatch) · A Go tool for following log files, filtering events by severity and exporting matches as JSON Lines.
-- **Windows utilities** · [PC Optimizer](https://github.com/arfanshaik/AFX-PC-Optimizer), [Driver Checker](https://github.com/arfanshaik/AFX-Driver-Checker) and [Gaming Mode](https://github.com/arfanshaik/AFX-Gaming-Mode)
+I built a TypeScript CLI to see what an endpoint sends back. It prints the headers and body, measures response times, and can replay a saved collection of requests. [See a local health check](https://github.com/arfanshaik/arfanshaik/blob/main/assets/projects/api-inspector.webp).
 
 <details>
-<summary>GitHub contribution activity</summary>
+<summary><strong>More projects</strong></summary>
 
-<img src="./assets/snake.svg" width="100%" alt="An animated snake moving through my GitHub contribution calendar.">
-
-<img src="./assets/skyline.svg" width="100%" alt="An isometric view of my daily GitHub contributions.">
+| Project | What I built |
+| --- | --- |
+| [AFX PC Intelligence](https://github.com/arfanshaik/AFX-PC-Intelligence) | A college hackathon PC planner that turns a budget in rupees into a parts list and checks compatibility. |
+| [AFX Portfolio](https://github.com/arfanshaik/AFX-portfolio-) | A Next.js portfolio with a samurai portrait reveal you can control by pointer, touch or keyboard. |
+| [Regex Tester](https://github.com/arfanshaik/AFX-Regex-Tester) | A browser playground for highlighting matches, inspecting capture groups and previewing replacements. |
+| [LogWatch](https://github.com/arfanshaik/AFX-LogWatch) | A Go tool that follows logs, filters events by severity and exports matches as JSON Lines. |
+| Windows utilities | [PC Optimizer](https://github.com/arfanshaik/AFX-PC-Optimizer), [Driver Checker](https://github.com/arfanshaik/AFX-Driver-Checker) and [Gaming Mode](https://github.com/arfanshaik/AFX-Gaming-Mode). |
 
 </details>
 
+<h2>
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/toolkit-mobile.svg">
+  <img src="./assets/motion/toolkit.svg" width="100%" alt="My toolkit">
+</picture>
+</h2>
+
+- **Interfaces** · HTML, CSS, JavaScript and TypeScript. I use React with Vite or Next.js.
+- **APIs and systems** · Python and FastAPI for services, Node.js for command-line tools, and Go for log processing. I also write C++.
+- **Design and delivery** · Figma for prototypes, Git for version control, and GitHub Actions for automated tests.
+
+Right now I’m learning how to make an AI assistant point back to the passage it used to answer a question.
+
+<h2>
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/contribution-weeks-mobile.svg">
+  <img src="./assets/contribution-weeks.svg" width="100%" alt="GitHub activity over my latest twelve weeks. Each bar shows one week of contributions.">
+</picture>
+</h2>
+
+<details>
+<summary>See the full year as a contribution snake and a 3D skyline</summary>
+
+<img src="./assets/snake.svg" width="100%" alt="A red snake follows my GitHub contribution calendar.">
+
+<img src="./assets/skyline.svg" width="100%" alt="A block for each day of GitHub contributions. Taller blocks mean more contributions.">
+
+</details>
+
+<p>
 <a href="https://shaikarfandev.netlify.app/">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/afx-scarlet-finale-still.png">
-    <img src="./assets/afx-scarlet-finale.gif" width="100%" alt="Visit my portfolio. The AFX monogram animates above the words Build. Break. Learn. Rebuild.">
-  </picture>
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/arfanshaik/arfanshaik/main/assets/motion/portfolio-mobile.svg">
+  <img src="./assets/motion/portfolio.svg" width="100%" alt="Open my portfolio">
+</picture>
 </a>
+</p>
+
+For internships and collaborations, [message me on LinkedIn](https://www.linkedin.com/in/arfan-shaik-99k).

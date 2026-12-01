@@ -134,10 +134,76 @@ def skyline(days, tiles):
     return document('3D contribution graph', 'One block per day. Weeks run left to right.', 305, parts)
 
 
+def weekly_activity(days, mobile=False):
+    """Draw the most recent twelve Sunday-to-Saturday weeks, including the current partial week."""
+    end = days[-1][0]
+    current_sunday = end - timedelta(days=(end.weekday() + 1) % 7)
+    start = current_sunday - timedelta(weeks=11)
+    counts = [0] * 12
+    for day, count, _ in days:
+        if start <= day <= end:
+            counts[(day - start).days // 7] += count
+
+    total = sum(counts)
+    maximum = max(counts)
+    first_label = start.strftime('%d %b %Y')
+    last_label = end.strftime('%d %b %Y')
+    w, h = (620, 260) if mobile else (1000, 228)
+    parts = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="title description">',
+        '<title id="title">GitHub activity</title>',
+        f'<desc id="description">{total:,} contributions from {first_label} through {last_label}. '
+        'Each bar is a week, with the latest week on the right.</desc>',
+        '<defs><linearGradient id="red" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff536d"/>'
+        '<stop offset="1" stop-color="#ad2444"/></linearGradient></defs>',
+        '<style>@media(prefers-reduced-motion:no-preference){.shine{animation:scan 7s ease-in-out infinite}'
+        '@keyframes scan{0%,16%,80%,100%{opacity:0}44%{opacity:.65}}}</style>',
+        f'<rect width="{w}" height="{h}" fill="#171418"/>',
+        label(27 if mobile else 39, 35 if mobile else 42, 'GITHUB ACTIVITY', 18, '#ffacb9'),
+    ]
+    size = (70 if mobile else 94) if total < 10000 else (55 if mobile else 75)
+    parts.append(f'<text x="{22 if mobile else 34}" y="{104 if mobile else 133}" fill="#f4eee5" '
+                 f'font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="{size}">{total:,}</text>')
+    if mobile:
+        label_x = max(196, 35 + len(f'{total:,}') * size * .64)
+        parts.extend([label(label_x, 77, 'contributions', 21, '#f4eee5'),
+                      label(label_x, 104, 'in 12 weeks', 20, '#d2bdc4')])
+        baseline, left, pitch, width, chart_height = 207, 32, 48, 33, 70
+    else:
+        parts.extend([label(40, 164, 'contributions in 12 weeks', 18, '#f4eee5'),
+                      label(40, 203, f'{first_label} – {last_label}', 15, '#d2bdc4')])
+        baseline, left, pitch, width, chart_height = 163, 452, 42, 29, 97
+    right = left + 11 * pitch + width
+    for y in (baseline - chart_height, baseline - chart_height / 2, baseline):
+        parts.append(f'<path d="M{left-4} {y}H{right+4}" fill="none" stroke="#51444e" stroke-dasharray="3 6"/>')
+    for i, count in enumerate(counts):
+        x = left + i * pitch
+        height = max(3, round(chart_height * count / maximum)) if maximum else 3
+        y = baseline - height
+        week_start = start + timedelta(weeks=i)
+        week_end = min(end, week_start + timedelta(days=6))
+        parts.append(f'<g><title>{week_start.isoformat()} to {week_end.isoformat()}: {count} contributions</title>')
+        if count:
+            parts.append(f'<rect x="{x}" y="{y}" width="{width}" height="{height}" rx="2" fill="url(#red)"/>')
+            parts.append(f'<rect class="shine" x="{x}" y="{y}" width="{width}" height="3" rx="1" '
+                         f'fill="#fff2e5" opacity="0" style="animation-delay:{i * 0.19:.2f}s"/>')
+        else:
+            parts.append(f'<rect x="{x}" y="{baseline-2}" width="{width}" height="2" fill="#92737d"/>')
+        if maximum and i == counts.index(maximum):
+            parts.append(label(x + width/2, y - 6, str(count), 15, '#ffbdc8', 'middle'))
+        parts.append('</g>')
+    parts.extend([label(left, baseline + 32, first_label if mobile else start.strftime('%d %b'), 16, '#dccbd0'),
+                  label(right, baseline + 32, last_label if mobile else end.strftime('%d %b'), 16, '#dccbd0', 'end'),
+                  '</svg>', ''])
+    return '\n'.join(parts)
+
+
 if __name__ == '__main__':
     days = calendar_days(json.loads(Path(sys.argv[1]).read_text()))
     tiles = locations(days)
     dest = Path(sys.argv[2])
     dest.mkdir(parents=True, exist_ok=True)
-    for name, content in [('snake.svg', snake_calendar(days, tiles)), ('skyline.svg', skyline(days, tiles))]:
+    for name, content in [('snake.svg', snake_calendar(days, tiles)), ('skyline.svg', skyline(days, tiles)),
+                          ('contribution-weeks.svg', weekly_activity(days)),
+                          ('contribution-weeks-mobile.svg', weekly_activity(days, mobile=True))]:
         (dest / name).write_text(content, encoding='utf-8')

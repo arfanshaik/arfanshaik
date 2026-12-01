@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="260" viewBox="0 0 620 260" role="img" aria-labelledby="title description">
+<title id="title">GitHub activity</title>
+<desc id="description">207 contributions from 13 Sep 2026 through 30 Nov 2026. Each bar is a week, with the latest week on the right.</desc>
+<defs><linearGradient id="red" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff536d"/><stop offset="1" stop-color="#ad2444"/></linearGradient></defs>
+<style>@media(prefers-reduced-motion:no-preference){.shine{animation:scan 7s ease-in-out infinite}@keyframes scan{0%,16%,80%,100%{opacity:0}44%{opacity:.65}}}</style>
+<rect width="620" height="260" fill="#171418"/>
+<text x="27" y="35" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="18" fill="#ffacb9">GITHUB ACTIVITY</text>
+<text x="22" y="104" fill="#f4eee5" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="70">207</text>
+<text x="196" y="77" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="21" fill="#f4eee5">contributions</text>
+<text x="196" y="104" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="20" fill="#d2bdc4">in 12 weeks</text>
+<path d="M28 137H597" fill="none" stroke="#51444e" stroke-dasharray="3 6"/>
+<path d="M28 172.0H597" fill="none" stroke="#51444e" stroke-dasharray="3 6"/>
+<path d="M28 207H597" fill="none" stroke="#51444e" stroke-dasharray="3 6"/>
+<g><title>2026-09-13 to 2026-09-19: 0 contributions</title>
+<rect x="32" y="205" width="33" height="2" fill="#92737d"/>
+</g>
+<g><title>2026-09-20 to 2026-09-26: 173 contributions</title>
+<rect x="80" y="137" width="33" height="70" rx="2" fill="url(#red)"/>
+<rect class="shine" x="80" y="137" width="33" height="3" rx="1" fill="#fff2e5" opacity="0" style="animation-delay:0.19s"/>
+<text x="96.5" y="131" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="15" fill="#ffbdc8">173</text>
+</g>
+<g><title>2026-09-27 to 2026-10-03: 16 contributions</title>
+<rect x="128" y="201" width="33" height="6" rx="2" fill="url(#red)"/>
+<rect class="shine" x="128" y="201" width="33" height="3" rx="1" fill="#fff2e5" opacity="0" style="animation-delay:0.38s"/>
+</g>
+<g><title>2026-10-04 to 2026-10-10: 3 contributions</title>
+<rect x="176" y="204" width="33" height="3" rx="2" fill="url(#red)"/>
+<rect class="shine" x="176" y="204" width="33" height="3" rx="1" fill="#fff2e5" opacity="0" style="animation-delay:0.57s"/>
+</g>
+<g><title>2026-10-11 to 2026-10-17: 0 contributions</title>
+<rect x="224" y="205" width="33" height="2" fill="#92737d"/>
+</g>
+<g><title>2026-10-18 to 2026-10-24: 0 contributions</title>
+<rect x="272" y="205" width="33" height="2" fill="#92737d"/>
+</g>
+<g><title>2026-10-25 to 2026-10-31: 0 contributions</title>
+<rect x="320" y="205" width="33" height="2" fill="#92737d"/>
+</g>
+<g><title>2026-11-01 to 2026-11-07: 0 contributions</title>
+<rect x="368" y="205" width="33" height="2" fill="#92737d"/>
+</g>
+<g><title>2026-11-08 to 2026-11-14: 0 contributions</title>
+<rect x="416" y="205" width="33" height="2" fill="#92737d"/>
+</g>
+<g><title>2026-11-15 to 2026-11-21: 8 contributions</title>
+<rect x="464" y="204" width="33" height="3" rx="2" fill="url(#red)"/>
+<rect class="shine" x="464" y="204" width="33" height="3" rx="1" fill="#fff2e5" opacity="0" style="animation-delay:1.71s"/>
+</g>
+<g><title>2026-11-22 to 2026-11-28: 0 contributions</title>
+<rect x="512" y="205" width="33" height="2" fill="#92737d"/>
+</g>
+<g><title>2026-11-29 to 2026-11-30: 7 contributions</title>
+<rect x="560" y="204" width="33" height="3" rx="2" fill="url(#red)"/>
+<rect class="shine" x="560" y="204" width="33" height="3" rx="1" fill="#fff2e5" opacity="0" style="animation-delay:2.09s"/>
+</g>
+<text x="32" y="239" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" fill="#dccbd0">13 Sep 2026</text>
+<text x="593" y="239" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" fill="#dccbd0">30 Nov 2026</text>
+</svg>
